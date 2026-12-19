@@ -9,8 +9,8 @@ LABEL "com.github.actions.icon"="cloud"
 LABEL "com.github.actions.color"="yellow"
 
 # renovate: datasource=github-release-attachments depName=dnscontrol packageName=StackExchange/dnscontrol
-ENV DNSCONTROL_VERSION="v5.12.0"
-ENV DNSCONTROL_CHECKSUM="157d7fa5e640cd70e6f75385e6af55cecdddacbc73b7b4afb38f8334b7a138fa"
+ENV DNSCONTROL_VERSION="v5.13.0"
+ENV DNSCONTROL_CHECKSUM="e5d20b56de0f7e2306895c49393d5db04048fc03d0c81841f4f7b24f51f7c08d"
 ENV USER=dnscontrol-user
 
 RUN apk -U --no-cache upgrade && \
